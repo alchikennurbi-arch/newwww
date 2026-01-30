@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <style>
+      .header2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        color: gray;
+      }
+      .header2 p {
+        color: black;
+        text-decoration: none;
+      }
+      .gridd {
+        display: grid;
+        justify-content: center;
+        align-content: center;
+        grid-template-columns: repeat(1, 4fr);
+        grid-template-rows: repeat(1, 3fr);
+        gap: 20px;
+      }
+      .first {
+        width: 600px;
+        display: grid;
+        grid-column: 1/3;
+        grid-row: 1/2;
+      }
+      .firstt {
+        display: none;
+      }
+      .second {
+        grid-row: 1/3;
+        grid-column: 3/4;
+        width: 300px;
+
+        padding: 20px;
+        background-color: rgb(23, 23, 43);
+        color: white;
+      }
+      .third {
+        width: 200px;
+        font-size: 20px;
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 2/3;
+      }
+      .fourth {
+        width: 300px;
+
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 2/3;
+      }
+      .sixx {
+        display: grid;
+        grid-column: 1/2;
+        grid-row: 3/4;
+      }
+      .seventh {
+        display: grid;
+        grid-column: 2/3;
+        grid-row: 3/4;
+      }
+      .eight {
+        display: grid;
+        grid-column: 3/4;
+        grid-row: 3/4;
+      }
+      .read_More {
+        background-color: rgb(206, 78, 78);
+        padding: 10px;
+        width: 150px;
+        border: none;
+      }
+      .read_More:hover {
+        background-color: black;
+        color: white;
+        cursor: pointer;
+      }
+      .menu {
+        display: none;
+      }
+
+      @media screen and (max-width: 500px) {
+        .container {
+          width: 100%;
+          align-items: stretch;
+          padding: 20px;
+        }
+        .header2 {
+          position: absolute;
+          top: 100px;
+          color: black;
+          left: 200px;
+          flex-direction: column;
+          align-items: start;
+          display: none;
+          background-color: white;
+          padding: 10px;
+          padding-right: 110px;
+          padding-bottom: 400px;
+          z-index: 3;
+        }
+        .nav.active {
+          display: flex;
+        }
+        .nav a {
+          padding: 0px;
+        }
+        .menu {
+          margin-left: -700px;
+          display: flex;
+          cursor: pointer;
+        }
+        .nav {
+          position: absolute;
+          width: 100%;
+          background-color: white;
+          flex-direction: column;
+          display: none;
+        }
+        .nav p {
+          padding: 15px 0;
+        }
+        .header {
+          display: flex;
+          width: 100%;
+          margin-left: -70px;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .firstt {
+          display: grid;
+          position: relative;
+          left: -40px;
+          z-index: 0;
+        }
+        .gridd {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+
+        .first {
+          display: none;
+          width: 100%;
+        }
+        .third {
+          position: relative;
+          top: 0px;
+          left: -40px;
+          display: grid;
+        }
+        .second {
+          position: absolute;
+          top: 750px;
+          left: 10px;
+          display: grid;
+        }
+        .fourth {
+          position: absolute;
+          top: 600px;
+          left: 10px;
+          display: grid;
+        }
+
+        .gridd > * {
+          grid-column: 1 / -1;
+          width: 100%;
+          margin: 0;
+        }
+        .sixx {
+          top: 1158px;
+          left: -20px;
+          position: absolute;
+        }
+        .sevenn {
+          top: 1320px;
+          left: -20px;
+          position: absolute;
+        }
+        .eighth {
+          top: 1490px;
+          left: 10px;
+          position: absolute;
+        }
+        .header2.active {
+          display: flex;
+        }
+      }
+    </style>
+    <title>Frontend Mentor | News homepage</title>
+  </head>
+  <body>
+    <div
+      style="
+        gap: 50px;
+        display: flex;
+        flex-direction: column;
+        padding: 40px;
+        justify-content: center;
+        align-items: center;
+      "
+      class="container"
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          gap: 630px;
+        "
+        class="header"
+      >
+        <img src="assets/images/logo.svg" alt="" />
+        <img class="menu" src="assets/images/icon-menu.svg" alt="" />
+
+        <nav class="header2">
+          <a>Home</a>
+          <a>New</a>
+          <a>Popular</a>
+          <a>Trending</a>
+        </nav>
+      </div>
+
+      <div class="gridd">
+        <img class="first" src="assets/images/image-web-3-desktop.jpg" alt="" />
+        <img class="firstt" src="assets/images/image-web-3-mobile.jpg" alt="" />
+        <div class="third"><h1>The Bright Future of Web 3.0?</h1></div>
+        <div class="fourth">
+          <p>
+            We dive into the next evolution of the web that claims to put the
+            power of the platforms back into the hands of the people. But is it
+            really fulfilling its promise?
+          </p>
+          <button class="read_More">Read more</button>
+        </div>
+        <div class="second">
+          <h2 style="color: yellow">New</h2>
+          <div class="one" style="border-bottom: 1px solid white">
+            <p><b>Hydrogen VS Electric Cars</b></p>
+            <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+          </div>
+          <div class="two" style="border-bottom: 1px solid white">
+            <p><b> The Downsides of AI Artistry</b></p>
+            <p>
+              What are the possible adverse effects of on-demand AI image
+              generation?
+            </p>
+          </div>
+          <div class="three" style="border-bottom: 1px solid white">
+            <p><b> Is VC Funding Drying Up?</b></p>
+            <p>
+              Private funding by VC firms is down 50% YOY. We take a look at
+              what that means.
+            </p>
+          </div>
+        </div>
+
+        <div class="sixx">
+          <div
+            class="six"
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+            "
+          >
+            <img
+              width="100px"
+              height="130px"
+              src="assets/images/image-retro-pcs.jpg"
+              alt=""
+            />
+            <div style="display: flex; flex-direction: column; width: 200px">
+              <h2 style="margin-top: 20px">01</h2>
+              <h5 style="margin-top: -12px">Reviving Retro PCs</h5>
+              <p style="margin-top: -12px">
+                What happens when old PCs are given modern upgrades?
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="sevenn">
+          <div
+            class="seventh"
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+            "
+          >
+            <img
+              width="100px"
+              height="130px"
+              src="assets/images/image-top-laptops.jpg"
+              alt=""
+            />
+            <div style="display: flex; flex-direction: column; width: 200px">
+              <h2 style="margin-top: 20px">02</h2>
+              <h5 style="margin-top: -12px">Top 10 Laptops of 2022</h5>
+              <p style="margin-top: -12px">
+                Our best picks for various needs and budgets.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="eight">
+          <div
+            class="eighth"
+            style="
+              display: flex;
+              flex-direction: row;
+              justify-content: center;
+              align-items: center;
+              gap: 10px;
+            "
+          >
+            <img
+              width="100px"
+              height="130px"
+              src="assets/images/image-gaming-growth.jpg"
+              alt=""
+            />
+            <div style="display: flex; flex-direction: column; width: 200px">
+              <h2 style="margin-top: 20px">03</h2>
+              <h5 style="margin-top: -12px">The Growth of Gaming</h5>
+              <p style="margin-top: -12px">
+                How the pandemic has sparked fresh opportunities.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const menu = document.querySelector(".menu");
+      const nav = document.querySelector(".header2");
+
+      menu.addEventListener("click", () => {
+        nav.classList.toggle("active");
+        menu.src = nav.classList.contains("active")
+          ? "assets/images/icon-menu-close.svg"
+          : "assets/images/icon-menu.svg";
+      });
+    </script>
+  </body>
+</html>
